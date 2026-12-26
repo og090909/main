@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Química de Grupos Funcionales — IPN–ESIQIE</title>
+  <meta name="description" content="Entrenador interactivo desde cero absoluto: 36 lecciones, 18 animaciones 3D/2D, Centro de Comando, Arañas y 5 Exámenes — 100% offline/local" />
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --bg-card: #ffffff;
+      --ink-primary: #0d1b2a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --accent: #10a37f;
+      --accent-soft: #d1e7dd;
+      --border: #e4e7eb;
+      --radius: 12px;
+      --shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    [data-theme="dark"] {
+      --bg: #0d1b2a;
+      --bg-card: #1e2d3b;
+      --ink-primary: #e0e7ff;
+      --ink-secondary: #a3b1c6;
+      --ink-muted: #475467;
+      --accent: #19c37d;
+      --accent-soft: #0f3460;
+      --border: #3a4a5c;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; }
+    body {
+      font-family: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+      background: var(--bg);
+      color: var(--ink-primary);
+      line-height: 1.5;
+    }
+    .max-w { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 2rem; margin-bottom: 2rem; }
+    .h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 600; letter-spacing: -0.025em; margin-bottom: 0.5rem; }
+    .h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 500; margin-bottom: 1rem; }
+    .btn { display: inline-block; background: var(--accent); color: #ffffff; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 500; margin: 0.25rem; transition: opacity 0.2s; }
+    .btn:hover { opacity: 0.9; }
+    .nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .features { font-size: 0.95rem; color: var(--ink-muted); line-height: 1.6; }
+    .badge { display: inline-block; padding: 0.25rem 0.5rem; background: var(--accent-soft); color: var(--accent); border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem; }
+  </style>
+</head>
+<body>
+  <div class="max-w">
+    <a href="https://og090909.github.io/qgf-interactivo/" target="_blank" style="font-size:1.2rem; font-weight:bold; color:var(--accent); text-decoration:none;">
+      Launch Interactive App →
+    </a>
+    <div class="card" style="margin-top:2rem;">
+      <h3>Química de Grupos Funcionales IPN–ESIQIE</h3>
+      <p class="features">
+        <span class="badge">36 lecciones</span>
+        <span class="badge">18 animaciones</span>
+        <span class="badge">5 exámenes (100 preguntas)</span>
+        <span class="badge">Centro de Comando</span>
+        <span class="badge">Arañas ESIQIE</span>
+      </p>
+      <p>
+        Entrenador interactivo 100% offline/local. Modo Light por defecto, Dark opcional. Sin TTS robótico — solo audio humano MP3. Arquitectura curricular diseñada con Gemini Helium XHigh. Progreso guardado en localStorage.
+      </p>
+      <hr style="margin: 1.5rem 0; border-color: var(--border);" />
+      <p><strong>Arquitectura:</strong> 11 escenas Three.js 3D + 7 simuladores SVG/Canvas 2D | <strong>Evaluación:</strong> 5 exámenes cronometrados | <strong>Audio:</strong> 36 clips TTS listos (voz humana, sin speechSynthesis)</p>
+      <p><small>Diseño OpenAI: fondo blanco/gris suave, acento verde #10a37f, fuentes Inter + JetBrains Mono. 0 llamadas a speechSynthesis.</small></p>
+    </div>
+    <div style="margin-top:2rem; font-size:0.85rem; color:var(--ink-muted);">
+      <p>Fuentes procesadas y auditadas al 100% mediante Swarm multiagente Gemini Helium:</p>
+      <ul style="padding-left:1.2rem;">
+        <li>66 videos curso funcionales (~46h 28m)</li>
+        <li>18 videos nomenclatura (~9h 49m)</li>
+        <li>PDFs manuscritos: 116 + 45 páginas visualizadas</li>
+        <li>25 exámenes Google Drive analizados</li>
+        <li>30 erratas documentadas y bloqueadas</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
